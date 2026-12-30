@@ -1,0 +1,86 @@
+[
+  {
+    "id": "V01",
+    "split": "validation",
+    "label": 1,
+    "reference": "Data structures organize information efficiently and improve the performance of computer programs.",
+    "query": "Data structures organize information efficiently and improve the performance of computer programs."
+  },
+  {
+    "id": "V02",
+    "split": "validation",
+    "label": 1,
+    "reference": "Graph algorithms calculate optimal routes through weighted networks and connected road systems.",
+    "query": "Graph algorithms calculate optimal paths through weighted networks and connected road systems."
+  },
+  {
+    "id": "V03",
+    "split": "validation",
+    "label": 1,
+    "reference": "Machine learning models identify patterns in data and generate predictions from examples.",
+    "query": "Machine learning models generate predictions from examples and identify patterns in data."
+  },
+  {
+    "id": "V04",
+    "split": "validation",
+    "label": 0,
+    "reference": "Photosynthesis allows green plants to convert sunlight into chemical energy.",
+    "query": "Computer keyboards contain keys used to enter information into digital devices."
+  },
+  {
+    "id": "V05",
+    "split": "validation",
+    "label": 0,
+    "reference": "Database transactions maintain consistency when multiple users modify stored records.",
+    "query": "Database administrators monitor storage capacity and schedule regular server backups."
+  },
+  {
+    "id": "V06",
+    "split": "validation",
+    "label": 0,
+    "reference": "Electric vehicles use batteries to power motors and require charging stations.",
+    "query": "Ocean currents influence weather patterns and distribute heat around the planet."
+  },
+  {
+    "id": "T01",
+    "split": "test",
+    "label": 1,
+    "reference": "Operating systems manage computer resources and coordinate the execution of multiple applications.",
+    "query": "Operating systems manage computer resources and coordinate the execution of multiple applications."
+  },
+  {
+    "id": "T02",
+    "split": "test",
+    "label": 1,
+    "reference": "Network protocols regulate communication between devices connected through digital networks.",
+    "query": "Network protocols regulate communication between computers connected through digital networks."
+  },
+  {
+    "id": "T03",
+    "split": "test",
+    "label": 1,
+    "reference": "Cloud computing provides scalable resources and enables remote storage of digital information.",
+    "query": "Cloud computing enables remote storage of digital information and provides scalable resources."
+  },
+  {
+    "id": "T04",
+    "split": "test",
+    "label": 0,
+    "reference": "Solar panels convert sunlight into electricity using photovoltaic cells.",
+    "query": "Chocolate cakes contain flour and cocoa powder as their primary ingredients."
+  },
+  {
+    "id": "T05",
+    "split": "test",
+    "label": 0,
+    "reference": "Sorting algorithms arrange elements according to a predefined order.",
+    "query": "Search algorithms locate target values within collections of elements."
+  },
+  {
+    "id": "T06",
+    "split": "test",
+    "label": 0,
+    "reference": "Digital cameras capture images using electronic sensors and optical lenses.",
+    "query": "Mountain ecosystems support diverse wildlife and vegetation at different elevations."
+  }
+]
